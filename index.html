@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Онлайн Волонтери | Технології на службі перемоги</title>
+    <meta name="description" content="Онлайн Волонтери — спільнота, де кожен перегляд перетворюється на реальну допомогу. Технології на службі перемоги.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Exo+2:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ========== HEADER ========== -->
+<header class="header" id="header">
+    <div class="header__inner container">
+        <a href="#hero" class="logo">
+            <img src="img/Logotyps.png" alt="Онлайн Волонтери" class="logo__img">
+            <span class="logo__text">Онлайн<br><span class="logo__accent">Волонтери</span></span>
+        </a>
+        <nav class="nav" id="mainNav" aria-label="Головна навігація">
+            <ul class="nav__list">
+                <li><a href="#video"   class="nav__link">Відео</a></li>
+                <li><a href="#mission" class="nav__link">Місія</a></li>
+                <li><a href="#join"    class="nav__link">Спільнота</a></li>
+                <li><a href="#donate"  class="nav__link">Підтримати</a></li>
+                <li><a href="#contacts" class="nav__link nav__link--cta btn btn-yellow">Долучитись</a></li>
+            </ul>
+        </nav>
+        <button class="burger" id="burger" aria-expanded="false" aria-label="Відкрити меню">
+            <span></span><span></span><span></span>
+        </button>
+    </div>
+</header>
+
+<!-- ========== HERO ========== -->
+<section class="hero" id="hero">
+    <div class="hero__bg">
+        <img src="img/hero-bg.jpg" alt="" class="hero__bg-img" aria-hidden="true">
+        <div class="hero__overlay"></div>
+    </div>
+
+    <div class="hero__content container">
+        <div class="hero__badge">🇺🇦 2026</div>
+        <h1 class="hero__title">
+            Кожен перегляд —<br>
+            <em class="hero__title-accent">удар по ворогу</em>
+        </h1>
+        <p class="hero__subtitle">
+            Ти просто дивишся рекламу. Ми разом збираємо кошти<br>
+            та перетворюємо їх на реальну допомогу через донати та збори.
+        </p>
+        <div class="hero__stats">
+            <div class="stat">
+                <span class="stat__num" data-target="12400">0</span>
+                <span class="stat__label">учасників</span>
+            </div>
+            <div class="stat__divider"></div>
+            <div class="stat">
+                <span class="stat__num" data-target="840">0</span><span class="stat__unit">к</span>
+                <span class="stat__label">переглядів</span>
+            </div>
+            <div class="stat__divider"></div>
+            <div class="stat">
+                <span class="stat__num" data-target="196">0</span><span class="stat__unit">+</span>
+                <span class="stat__label">зборів</span>
+            </div>
+        </div>
+        <div class="hero__cta">
+            <a href="#join" class="btn btn-yellow">Стати частиною шторму</a>
+            <a href="#mission" class="btn btn-ghost">Як це працює?</a>
+        </div>
+    </div>
+
+    <div class="hero__scroll-hint">
+        <span></span>
+    </div>
+</section>
+
+<!-- ========== VIDEO ========== -->
+<section class="video-section" id="video">
+    <div class="container">
+        <h2 class="section-title"><span class="section-title__accent">Наші</span> відео</h2>
+        <p class="section-subtitle">Цей ролик підкорив Facebook! Завдяки штучному інтелекту ми показали, що козацький дух вічний, а почуття гумору — наша зброя.</p>
+
+        <!-- Сітка: відео | реклама -->
+        <div class="video-layout">
+
+            <!-- Ліва частина: головне відео + картки -->
+            <div class="video-main-col">
+                <div class="video-wrap">
+                    <!-- Локальне відео Kozaki.mp4 -->
+                    <video
+                        class="video-player"
+                        src="img/Kozaki.mp4"
+                        controls
+                        preload="metadata"
+                        poster="img/Kozaki.mp4"
+                    ></video>
+                    <!-- Або YouTube iframe (розкоментуй і закоментуй <video> вище):
+                    <iframe src="https://www.youtube.com/embed/ВАШ_ID"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                            allowfullscreen></iframe>
+                    -->
+                </div>
+
+                <!-- Картки під відео 
+                <div class="video-cards-row">
+                    <div class="video-card">
+                        <div class="video-card__thumb video-placeholder--small">
+                            <div class="play-btn play-btn--sm">▶</div>
+                        </div>
+                        <div class="video-card__info">
+                            <p class="video-card__title">Козацький Драйв #1</p>
+                            <span class="video-card__views">42 тис. переглядів</span>
+                        </div>
+                    </div>
+                    <div class="video-card">
+                        <div class="video-card__thumb video-placeholder--small">
+                            <div class="play-btn play-btn--sm">▶</div>
+                        </div>
+                        <div class="video-card__info">
+                            <p class="video-card__title">Козацький Драйв #2</p>
+                            <span class="video-card__views">38 тис. переглядів</span>
+                        </div>
+                    </div>
+                    <div class="video-card">
+                        <div class="video-card__thumb video-placeholder--small">
+                            <div class="play-btn play-btn--sm">▶</div>
+                        </div>
+                        <div class="video-card__info">
+                            <p class="video-card__title">Козацький Драйв #3</p>
+                            <span class="video-card__views">29 тис. переглядів</span>
+                        </div>
+                    </div>
+                </div>-->
+            </div>
+<!-- /video-main-col -->
+            <!-- Права частина: рекламний блок -->
+            <aside class="video-ad-col">
+                <div class="ad-slot ad-slot--vertical">
+                    <p class="ad-slot__label">РЕКЛАМА ДЛЯ ПІДТРИМКИ ПРОЄКТУ</p>
+                    <div class="ad-slot__inner">
+                        <!-- Вставте сюди код Monetag (300×600 або 160×600) -->
+                        <span class="ad-slot__placeholder">[ Monetag<br>300×600 ]</span>
+                    </div>
+                </div>
+            </aside>
+
+        </div><!-- /video-layout -->
+    </div>
+</section>
+
+<!-- ========== MISSION / HOW IT WORKS ========== -->
+<section class="mission" id="mission">
+    <div class="container">
+        <h2 class="section-title"><span class="section-title__accent">Як</span> це працює?</h2>
+        <p class="section-subtitle">Проста схема, яка перетворює твою увагу на перемогу</p>
+
+        <div class="steps">
+            <div class="step">
+                <div class="step__num">01</div>
+                <div class="step__icon">👁️</div>
+                <h3 class="step__title">Ти дивишся</h3>
+                <p class="step__text">Заходиш на наш сайт і переглядаєш відео. Реклама поруч генерує кошти автоматично.</p>
+            </div>
+            <div class="step__arrow">→</div>
+            <div class="step">
+                <div class="step__num">02</div>
+                <div class="step__icon">💰</div>
+                <h3 class="step__title">Гроші збираються</h3>
+                <p class="step__text">Через Monetag та партнерів кошти акумулюються. Повна прозорість звітів у Facebook-групі.</p>
+            </div>
+            <div class="step__arrow">→</div>
+            <div class="step">
+                <div class="step__num">03</div>
+                <div class="step__icon">🎯</div>
+                <h3 class="step__title">Допомога летить</h3>
+                <p class="step__text">Через Donatello та прямі збори кошти перетворюються на дрони, аптечки і техніку.</p>
+            </div>
+        </div>
+
+        <!-- AD SLOT -->
+        <div class="ad-slot">
+            <p class="ad-slot__label">РЕКЛАМА ДЛЯ ПІДТРИМКИ ПРОЄКТУ</p>
+            <div class="ad-slot__inner">
+                <!-- Вставте сюди код Monetag -->
+                <span class="ad-slot__placeholder">[ Монетизаційний блок Monetag ]</span>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ========== JOIN / COMMUNITY ========== -->
+<section class="join" id="join">
+    <div class="container">
+        <h2 class="section-title"><span class="section-title__accent">Долучайся</span> до шторму</h2>
+        <p class="section-subtitle">Обери свій спосіб бути частиною спільноти</p>
+
+        <div class="join__grid">
+            <div class="join-card join-card--fb">
+                <div class="join-card__icon">
+                    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+                </div>
+                <h3 class="join-card__title">Facebook-група</h3>
+                <p class="join-card__text">Обговорення, нові ролики, звіти про збори та живе спілкування 12 000+ однодумців.</p>
+                <a href="ТВОЄ_ПОСИЛАННЯ_FB" class="btn btn-fb" target="_blank" rel="noopener">Вступити в групу</a>
+            </div>
+
+            <div class="join-card join-card--tg">
+                <div class="join-card__icon">
+                    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.96 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg>
+                </div>
+                <h3 class="join-card__title">Telegram-канал</h3>
+                <p class="join-card__text">Оперативні новини, сповіщення про нові збори та ексклюзивний контент для підписників.</p>
+                <a href="ТВОЄ_ПОСИЛАННЯ_TG" class="btn btn-tg" target="_blank" rel="noopener">Підписатись</a>
+            </div>
+
+            <div class="join-card join-card--yt">
+                <div class="join-card__icon">
+                    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+                </div>
+                <h3 class="join-card__title">YouTube-канал</h3>
+                <p class="join-card__text">Дивись, лайкай, ділись — кожен перегляд рахується. Підпишись та допомагай пасивно.</p>
+                <a href="ТВОЄ_ПОСИЛАННЯ_YT" class="btn btn-yt" target="_blank" rel="noopener">Підписатись на канал</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ========== DONATE ========== -->
+<section class="donate" id="donate">
+    <div class="container">
+        <div class="donate__inner">
+            <div class="donate__text">
+                <h2 class="donate__title">Підтримай прямим донатом</h2>
+                <p class="donate__desc">
+                    Хочеш прискорити справу? Зроби прямий внесок — кожна гривня йде на конкретний збір.
+                    Прозора звітність у нашій Facebook-групі після кожного закритого збору.
+                </p>
+                <ul class="donate__list">
+                    <li>✅ Всі кошти йдуть на задокументовані потреби</li>
+                    <li>✅ Публічна звітність після кожного збору</li>
+                    <li>✅ Без комісій — напряму на "банку"</li>
+                </ul>
+                <div class="donate__btns">
+                    <a href="ТВОЄ_ПОСИЛАННЯ_DONATELLO" class="btn btn-yellow" target="_blank" rel="noopener">Задонатити через Donatello</a>
+                    <a href="ТВОЄ_ПОСИЛАННЯ_MONOBANK" class="btn btn-ghost" target="_blank" rel="noopener">Monobank банка</a>
+                </div>
+            </div>
+            <div class="donate__logo">
+                <img src="img/Logotyps.png" alt="Онлайн Волонтери" class="donate__logo-img">
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ========== CONTACT FORM ========== -->
+<section class="contact" id="contacts">
+    <div class="container">
+        <h2 class="section-title"><span class="section-title__accent">Написати</span> нам</h2>
+        <p class="section-subtitle">Маєш ідею, пропозицію або хочеш стати волонтером? Ми читаємо кожне повідомлення.</p>
+
+        <div class="contact__inner">
+            <form class="form" id="contactForm" novalidate>
+                <div class="form__row">
+                    <div class="form__group">
+                        <label for="name" class="form__label">Ім'я *</label>
+                        <input type="text" id="name" name="name" class="form__input" placeholder="Твоє ім'я" required autocomplete="given-name">
+                        <span class="form__error" id="nameError"></span>
+                    </div>
+                    <div class="form__group">
+                        <label for="email" class="form__label">Email *</label>
+                        <input type="email" id="email" name="email" class="form__input" placeholder="your@email.com" required autocomplete="email">
+                        <span class="form__error" id="emailError"></span>
+                    </div>
+                </div>
+                <div class="form__group">
+                    <label for="subject" class="form__label">Тема</label>
+                    <input type="text" id="subject" name="subject" class="form__input" placeholder="Тема повідомлення">
+                    <span class="form__error" id="subjectError"></span>
+                </div>
+                <div class="form__group">
+                    <label for="message" class="form__label">Повідомлення *</label>
+                    <textarea id="message" name="message" class="form__textarea" placeholder="Твоє повідомлення..." required rows="5"></textarea>
+                    <span class="form__error" id="messageError"></span>
+                </div>
+                <button type="submit" class="btn btn-yellow form__submit">Надіслати повідомлення</button>
+            </form>
+
+            <div class="contact__info">
+                <h3 class="contact__map-title">Ми в соцмережах</h3>
+                <div class="contact__socials">
+                    <a href="ТВОЄ_ПОСИЛАННЯ_FB" class="social-link social-link--fb" target="_blank" rel="noopener">
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+                        Facebook-група
+                    </a>
+                    <a href="ТВОЄ_ПОСИЛАННЯ_TG" class="social-link social-link--tg" target="_blank" rel="noopener">
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.96 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg>
+                        Telegram-канал
+                    </a>
+                    <a href="ТВОЄ_ПОСИЛАННЯ_YT" class="social-link social-link--yt" target="_blank" rel="noopener">
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+                        YouTube-канал
+                    </a>
+                </div>
+
+                <div class="contact__ad-slot">
+                    <p class="ad-slot__label">РЕКЛАМА ДЛЯ ПІДТРИМКИ ПРОЄКТУ</p>
+                    <div class="ad-slot__inner ad-slot__inner--sm">
+                        <span class="ad-slot__placeholder">[ Monetag блок ]</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ========== FOOTER ========== -->
+<footer class="footer">
+    <div class="container">
+        <div class="footer__top">
+            <a href="#hero" class="footer__logo">
+                <img src="img/Logotyps.png" alt="Онлайн Волонтери" class="footer__logo-img">
+                <span>Онлайн Волонтери</span>
+            </a>
+            <nav class="footer__nav">
+                <a href="#video">Відео</a>
+                <a href="#mission">Місія</a>
+                <a href="#join">Спільнота</a>
+                <a href="#donate">Підтримати</a>
+                <a href="#contacts">Контакти</a>
+            </nav>
+        </div>
+        <div class="footer__bottom">
+            <p class="footer__copy">© 2026 Онлайн Волонтери. Створено з вірою в перемогу. 🇺🇦</p>
+            <div class="footer__social">
+                <a href="ТВОЄ_ПОСИЛАННЯ_FB" target="_blank" rel="noopener">Facebook</a>
+                <a href="ТВОЄ_ПОСИЛАННЯ_TG" target="_blank" rel="noopener">Telegram</a>
+                <a href="ТВОЄ_ПОСИЛАННЯ_YT" target="_blank" rel="noopener">YouTube</a>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<!-- SCROLL TO TOP -->
+<button class="scroll-top" id="scrollTop" aria-label="Прокрутити вгору">
+    <svg viewBox="0 0 24 24"><path d="M12 4l-8 8h5v8h6v-8h5z"/></svg>
+</button>
+
+<script src="js/main.js"></script>
+</body>
+</html>
